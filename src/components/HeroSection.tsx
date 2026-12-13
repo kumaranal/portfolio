@@ -8,7 +8,7 @@ const HeroSection = () => {
       <div className="wrap hero-grid">
         <div>
           <p className="mono in" style={{ "--i": 0 } as CSSProperties}>
-            {profile.role} · 6 years · India
+            {profile.role} · Since 2020 · India
           </p>
           <h1
             className="h1 disp in"
@@ -20,7 +20,7 @@ const HeroSection = () => {
             className="sub in"
             style={{ "--i": 2, marginTop: 26 } as CSSProperties}
           >
-            Senior Software Engineer with 6 years of experience building
+            Senior Software Engineer building systems since 2020:
             full-stack and backend systems with Python, FastAPI, Node.js, and
             TypeScript, backed by React/Angular frontends and PostgreSQL/MongoDB
             data layers. Experienced in REST/GraphQL APIs, microservices,
