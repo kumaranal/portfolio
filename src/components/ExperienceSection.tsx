@@ -12,7 +12,7 @@ const ExperienceSection = () => {
     <section id="experience" className="sec">
       <div className="wrap">
         <p className="mono rv">02 / Experience</p>
-        <h2 className="h2 disp rv">Six years, three companies, one thread: ownership.</h2>
+        <h2 className="h2 disp rv">Since 2020, three companies, one thread: ownership.</h2>
         <div style={{ marginTop: 48 }}>
           {companies.map((company) => (
             <article className="role rv" key={company.name}>

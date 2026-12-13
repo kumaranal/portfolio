@@ -7,8 +7,8 @@
     "linkedin": "https://www.linkedin.com/in/anal-kumar-biswas-733488356/",
     "website": "https://analkumarbiswas.com",
     "whatsapp": "https://wa.me/917003080703",
-    "resume": "https://drive.google.com/file/d/1M4vigssr-YsJ2XFCGaAU4STqZ4oS8tG3/view?usp=sharing",
-    "fullResume": "https://drive.google.com/file/d/1Htnem3Q17wy63XJpvTpdd08dlNctl6Sx/view?usp=sharing"
+    "resume": "/AnalBiswas_resume.pdf",
+    "fullResume": "/AnalBiswas_resume.pdf"
   },
   "highlights": [
     {
@@ -82,10 +82,11 @@
           "title": "AI-Assisted Enterprise QA Automation & Event-Driven Platform",
           "domain": "Distributed Systems",
           "stack": "Kafka · NestJS · 11 services",
-          "summary": "Split a monolithic test runner into 11 NestJS microservices over Kafka and cut production MTTR by 40% across ~1M daily events.",
+          "summary": "Split a monolithic test runner into 11 NestJS microservices over Kafka, cutting production MTTR by 40% across ~500K QA events a day with zero message loss.",
           "problem": "Synchronous service-to-service calls meant one slow test runner stalled the entire QA pipeline, and a failed run stayed invisible until somebody went looking for it.",
           "approach": "I decomposed the monolithic runner into 11 Kafka-based NestJS microservices: versioned event contracts, idempotent consumers, bounded retries with dead-letter queues, and OpenTelemetry carried through the event envelope. Alongside it, I integrated Keycloak for OAuth 2.0/OIDC single sign-on, automated bug tracking and Jira ticketing workflows, and built AI developer agents on MCP and Claude Code that cut new-service setup from four hours to fifteen minutes.",
-          "result": "1M+ telemetry events a day, 70% lower operational latency, 40% better mean time to recovery."
+          "result": "~500K QA events a day processed with zero message loss, and production MTTR cut by 40%.",
+          "tradeoff": "Chose Kafka over a task queue for per-suite ordering and replay, accepting the operational weight of partitions, rebalances and lag monitoring."
         }
       ]
     },
@@ -171,7 +172,7 @@
         "Python",
         "JavaScript (ES6+)",
         "TypeScript",
-        "Java (working knowledge)",
+        "Core Java",
         "SQL",
         "C++"
       ]
@@ -183,29 +184,34 @@
         "Next.js",
         "Angular",
         "HTML5",
-        "CSS3"
+        "CSS3",
+        "GraphQL"
       ]
     },
     {
       "title": "Backend & architecture",
       "items": [
-        "FastAPI",
+        "Python FastAPI",
+        "Pyramid",
         "Node.js",
         "NestJS",
         "Express.js",
         "RESTful APIs",
         "GraphQL",
         "OAuth 2.0 / OIDC",
+        "Keycloak",
         "Microservices",
         "Event-Driven Architecture",
         "Kafka",
         "RabbitMQ",
         "WebRTC",
+        "LiveKit",
         "Model Context Protocol (MCP)",
         "Claude Code",
         "System design",
         "HLD (High Level Design)",
         "LLD (Low Level Design)",
+        "Scalability",
         "Data Structures & Algorithms"
       ]
     },
@@ -244,6 +250,7 @@
       "title": "Quality & observability",
       "items": [
         "OpenTelemetry",
+        "Grafana",
         "Distributed tracing",
         "Swagger",
         "Jest",
@@ -251,6 +258,14 @@
         "Agile / Scrum",
         "Sentry",
         "Datadog"
+      ]
+    },
+    {
+      "title": "Other",
+      "items": [
+        "Jira",
+        "TrueVault",
+        "Stripe API"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { companies, WorkItem } from "@/data/portfolio";
 
-const featuredIds = ["p1", "p6", "p9"];
+const featuredIds = ["p1", "p2", "p6", "p9"];
 
 const allItems: WorkItem[] = companies.flatMap((c) => c.items);
 const featured = featuredIds
